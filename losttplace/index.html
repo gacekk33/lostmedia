@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111116">
+
+    <title>losttplace — Paint the world</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <a class="brand" href="#">
+        <span class="brand-logo">L</span>
+        <span>lostt<span class="pink">place</span></span>
+    </a>
+
+    <div class="top-status">
+        <span class="status-dot"></span>
+        <span>GLOBAL CANVAS</span>
+        <span id="connectionStatus">CONNECTING...</span>
+    </div>
+
+    <button class="help-button" id="aboutButton">?</button>
+
+</header>
+
+
+<section class="toolbar">
+
+    <div class="tools">
+
+        <button id="paintButton" class="tool-button active">
+            <span>✎</span>
+            <span class="tool-name">Paint</span>
+        </button>
+
+        <button id="eraserButton" class="tool-button">
+            <span>⌫</span>
+            <span class="tool-name">Eraser</span>
+        </button>
+
+    </div>
+
+
+    <div class="palette-section">
+
+        <span class="section-label">PALETTE</span>
+
+        <div id="palette" class="palette"></div>
+
+    </div>
+
+
+    <div class="current-color-section">
+
+        <span class="section-label">SELECTED</span>
+
+        <div id="currentColor" class="current-color"></div>
+
+    </div>
+
+
+    <div class="toolbar-spacer"></div>
+
+
+    <button class="secondary-button" id="locationButton">
+        ◎ <span>My location</span>
+    </button>
+
+    <button class="secondary-button" id="worldButton">
+        ⌖ <span>World</span>
+    </button>
+
+</section>
+
+
+<main class="map-container">
+
+    <div id="map"></div>
+
+    <div class="map-label">
+        <span class="status-dot"></span>
+        SHARED WORLD
+    </div>
+
+    <div class="map-instructions">
+        Click or drag to paint
+    </div>
+
+    <div id="coordinates" class="coordinates">
+        0.0000, 0.0000
+    </div>
+
+</main>
+
+
+<footer class="bottom-bar">
+
+    <div class="bottom-item">
+        <span>MODE</span>
+        <strong id="mode">PAINT</strong>
+    </div>
+
+    <div class="bottom-item">
+        <span>PIXELS</span>
+        <strong id="pixelCount">0</strong>
+    </div>
+
+    <div class="bottom-message">
+        ONE WORLD. ONE CANVAS.
+    </div>
+
+</footer>
+
+
+<dialog id="aboutDialog">
+
+    <div class="dialog-header">
+
+        <div class="brand">
+            lostt<span class="pink">place</span>
+        </div>
+
+        <button id="closeDialog" class="help-button">×</button>
+
+    </div>
+
+    <h2>Paint the world.</h2>
+
+    <p>
+        losttplace is a global collaborative pixel canvas.
+        Everyone can paint, explore and create together.
+    </p>
+
+    <p class="dialog-muted">
+        No accounts. No painting cooldowns.
+        Just one shared canvas.
+    </p>
+
+    <button id="understandButton" class="primary-button">
+        UNDERSTOOD
+    </button>
+
+</dialog>
+
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
