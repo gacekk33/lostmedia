@@ -1,7 +1,7 @@
 window.LOSTTPLACE_CONFIG = {
 
-    SUPABASE_URL: "https://TWOJ-PROJEKT.supabase.co",
+    SUPABASE_URL: "https://xfuiimqcqpwqrgujhuzv.supabase.co",
 
-    SUPABASE_ANON_KEY: "TWOJ_KLUCZ_ANON"
+    SUPABASE_ANON_KEY: "sb_publishable_KvDTQ0KtO-fxMJDySa1Sag_GWrCrKpR"
 
 };
