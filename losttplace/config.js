@@ -1,0 +1,7 @@
+window.LOSTTPLACE_CONFIG = {
+
+    SUPABASE_URL: "https://TWOJ-PROJEKT.supabase.co",
+
+    SUPABASE_ANON_KEY: "TWOJ_KLUCZ_ANON"
+
+};
